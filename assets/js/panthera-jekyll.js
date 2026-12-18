@@ -154,6 +154,17 @@ jQuery(document).ready(function () {
   })();
 
   (function () {
+    var certificateDialog = document.getElementById('publication-certificate');
+    var certificateLink = document.querySelector('[data-certificate-open]');
+    if (!certificateDialog || !certificateLink || !certificateDialog.showModal) { return; }
+
+    certificateLink.addEventListener('click', function (event) {
+      event.preventDefault();
+      certificateDialog.showModal();
+    });
+  })();
+
+  (function () {
     var emoticons = ['🧚🏻‍♀️', '💘', '💕', '🤔', '🐾', '🗿', '🤧', '🐕‍🦺', '🐡', '🪸', '🍤', '🦤', '🥨', '🫶', '😡', '💝', '😽', '❄️', '⭐', '🥳', '🧐', '❤️', '🧡', '🍿', '🐩', '🍰', '👽', '🧑‍🎄', '💍', '🍓', '🍑', '☔', '🎂', '🐹', '🥺', '🍔', '✨', '💫', '😻', '👯‍♀️', '💃', '🧞‍♀️', '🐰', '🍒', '💖', '🥰', '🎀', '🎉','💌','👀'];
 
     jQuery(document).on('click', function (e) {

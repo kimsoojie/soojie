@@ -36,11 +36,25 @@ permalink: /publication/
         </p>
 
         <p class="publication-card__info">
-          <span><span class="publication-card__emoji">👥</span><span class="publication-card__emoji">💰</span> 3rd of 58 entries in a sponsor-funded prize competition (1,669 model submissions, 112 participants)</span>
+          <span><span class="publication-card__emoji">👥</span><span 3rd of 58 entries</span>
         </p>
 
-        <a class="publication-card__arxiv" href="https://arxiv.org/abs/2609.10187" target="_blank" rel="noopener">arXiv</a>
+        <div class="publication-card__links">
+          <a class="publication-card__button" href="https://arxiv.org/abs/2609.10187" target="_blank" rel="noopener">arXiv</a>
+          <a class="publication-card__button" href="{{ '/assets/images/publication/1/Second_Runner_Up.pdf' | relative_url }}" target="_blank" rel="noopener" data-certificate-open aria-haspopup="dialog" aria-controls="publication-certificate">Certificate</a>
+        </div>
       </div>
     </div>
   </article>
 </section>
+
+<dialog class="publication-certificate" id="publication-certificate" aria-labelledby="publication-certificate-title">
+  <div class="publication-certificate__header">
+    <h2 id="publication-certificate-title">Certificate</h2>
+    <form method="dialog">
+      <button type="submit" class="publication-certificate__close" aria-label="Close certificate">Close ×</button>
+    </form>
+  </div>
+  <iframe class="publication-certificate__pdf" src="{{ '/assets/images/publication/1/Second_Runner_Up.pdf' | relative_url }}" title="MoCha 2026 certificate" loading="lazy"></iframe>
+  <p class="publication-certificate__fallback"><a href="{{ '/assets/images/publication/1/Second_Runner_Up.pdf' | relative_url }}" target="_blank" rel="noopener">Open PDF in a new tab</a></p>
+</dialog>
