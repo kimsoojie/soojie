@@ -31,13 +31,14 @@ permalink: /publication/
           Soojie Kim, Muhammad Munsif, Minkyung Kim, Seungryul Baek
         </p>
 
-        <p class="publication-card__venue">
-          <span class="publication-card__emoji">🏅</span> 3rd Place, MoCha 2026 Challenge @ ECCV 2026
-        </p>
-
-        <p class="publication-card__info">
-          <span><span class="publication-card__emoji">👥</span><span 3rd of 58 entries</span>
-        </p>
+        <div class="publication-card__highlights">
+          <p class="publication-card__venue">
+            <span class="publication-card__emoji">🏅</span> 3rd Place, MoCha 2026 Challenge @ ECCV 2026
+          </p>
+          <p class="publication-card__info">
+            <span class="publication-card__emoji">👥</span> 3rd of 58 entries
+          </p>
+        </div>
 
         <div class="publication-card__links">
           <a class="publication-card__button" href="https://arxiv.org/abs/2609.10187" target="_blank" rel="noopener">arXiv</a>

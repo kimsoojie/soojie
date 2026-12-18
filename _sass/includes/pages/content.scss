@@ -395,13 +395,20 @@
   overflow-wrap: anywhere;
 }
 
+.publication-card__highlights {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+
 .publication-card__venue {
   display: flex;
   align-items: center;
   gap: 9px;
   width: fit-content;
   max-width: 100%;
-  margin: 0 0 6px;
+  margin: 0;
   padding: 6px 12px;
   border: 1px solid rgba(96, 165, 250, .38);
   border-radius: 3px;
@@ -428,16 +435,6 @@
   font-size: clamp(.72rem, .84vw, .8rem);
   font-weight: 700;
   line-height: 1.25;
-}
-
-.publication-card__info > span {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-}
-
-.publication-card__info + .publication-card__info {
-  margin-top: 6px;
 }
 
 .publication-card__emoji {
