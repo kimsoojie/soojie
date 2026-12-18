@@ -33,7 +33,7 @@ permalink: /publication/
 
         <div class="publication-card__highlights">
           <p class="publication-card__venue">
-            <span class="publication-card__emoji">🏅</span> 3rd Place, MoCha 2026 Challenge @ ECCV 2026
+            <span class="publication-card__emoji">🏆</span> 3rd Place, MoCha 2026 Challenge @ ECCV 2026
           </p>
           <a class="publication-card__info" href="https://mocha.care-pd.ca/leaderboard.html" target="_blank" rel="noopener">
             <span class="publication-card__emoji">👥</span> 3rd of 58 entries
